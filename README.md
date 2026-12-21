@@ -1,1 +1,9 @@
 # CS-350-Smart-Thermostat
+
+Throughout this course, I created a smart thermostat using a Raspberry Pi, Python, and different hardware components. The purpose of this project was to create a working prototype that could monitor the current temperature, allow a user to change the desired temperature, and switch between heating, cooling, and off modes. I also researched different hardware architectures that could be used to connect the thermostat to the cloud in the future.
+
+I feel that one of the things I did particularly well was troubleshooting the problems I encountered throughout the project. There were several times when I did not know whether the issue was with my code or the way I connected the hardware. I learned to break problems down into smaller pieces and test each component individually. One area where I could improve is spending more time planning and testing my code throughout the development process instead of waiting until everything is connected.
+
+Some of the resources I am adding to my support network include Raspberry Pi documentation, Python documentation, GitHub, and online programming communities. These resources can help me better understand problems that I may encounter in future projects.
+
+The skills I learned throughout this course can be transferred to other projects involving programming, debugging, embedded systems, and IoT devices. I made my project more maintainable and readable by using descriptive variable names, functions, comments, and state machine logic to organize how the thermostat operates. I would also like to continue developing this project by connecting my Raspberry Pi to a web application that allows users to control the thermostat remotely. This course helped me better understand how software and hardware communicate with each other.
